@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+dist/
+# never in this repository: demos, maps, results, videos, music
+*.dm_*
+*.bsp
+*.pk3
+*.jsonl
+*.mp4
+*.avi
+*.mp3
+*.wav
+*.log
