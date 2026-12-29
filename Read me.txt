@@ -1,0 +1,198 @@
+QL CLIP STUDIO 0.28.1
+Created by QuakeClips
+
+Finds suspicious moments or best plays in Quake Live demos, records them as real gameplay, and joins them into one video with
+music. Free. Demos and videos stay on your PC.
+
+START
+1. Unzip the whole folder somewhere permanent.
+2. Double-click "QL Clip Studio". Windows may warn that the app is from an unknown publisher, because it is not signed:
+   choose More info, then Run anyway. You can also open app\Start.cmd instead, which does the same.
+   It uses a Python 3.11 or newer that is already on this PC. If it finds none, it offers to get one from python.org into its
+   own folder, or you show it where yours is. Nothing else on the PC changes.
+3. Press Install everything. This happens once.
+Lost your demos? "Find demos on this PC" looks through your folders, OneDrive and Quake Live. It only reads names.
+
+USE
+Home      Choose a demo or a folder, then press Scan. The house button brings you back here at any time.
+          Before a scan, choose what to look for: suspicious moments, best plays for a frag video, or both. You can scan for the
+          other one later. The two are separate lists with a video each, and best plays never appear in a report.
+          Scan speed is Automatic: it finds your processor's cores and uses half of them. Cool uses a quarter, in Windows
+          efficiency mode (least heat). Fast uses all of them. A long demo needs about 1 GB of memory, so a PC
+          with little memory checks fewer at a time.
+          A folder with more than 300 new demos is scanned in portions, the newest matches first. Results appear after every portion, and
+          you can watch and record them while the scan goes on: it waits during a recording. The analyzer keeps all results in memory to
+          compare players, so thousands of demos need a PC with 16 GB or more. The app says so when a collection gets too big.
+          "What does it look for?" lists every check, and how each one is shown on video. Turn a
+          check off to hide its moments. The scan itself never changes.
+Moments   What the scan found, or drop in one demo to check just that one.
+          Demos that were last checked by an older version are named above the list: Check them again applies the newer checks to them.
+          Press Watch to see a moment before you decide anything. Quake records it out of sight, 10 to 30 seconds on most PCs, and
+          then it plays here. Record slow replay adds a slow-motion version. Stop, at the top, ends a recording. Nothing goes into your video until you press Add to video.
+          Pick several and press Record all, then walk away: they are recorded one after another, more can be added to the queue
+          meanwhile, and the PC stays awake until it is done. After that, every one of them plays the second you click it.
+          Pick several with Ctrl+click, a range with Shift+click, or all with Ctrl+A, then add them in one go.
+          "All players" filters by person. People are told apart by Steam ID, so somebody with five names is one row. The box next to
+          a name in the list takes all of that player's moments. "All levels" filters by level, such as Elevated or Normal.
+          "All game modes and team sizes" filters by the match: Clan Arena or CTF, 1v1, up to 4v4, 5v5 and bigger. The bigger team counts.
+          Every clip is New, Queued, Ready or Watched. "Add to queue" collects clips, and Record the queue does them all in one go.
+          In Best plays, press This is me next to your name and your own plays come first. Make a frag video picks the best plays,
+          records what is missing and joins them with your song, the best one last.
+          Best plays has a big list with the video beside it. Big video, at the top, swaps the two. Filter by kind of play and by weapon
+          with one click. The harder ones are Pixel rail (at most a quarter of the enemy was in sight) and LG fight (both fired the
+          lightning gun at each other, and one was on target far more often). Last standing is a round won by the last one alive on
+          the team, with at least one kill in that time. Leave out players hides the plays by somebody, the frags on
+          somebody, or both, until you change it.
+          Find kills searches every kill in the demos you scanned for best plays: who, on whom, with which weapon, how many and how
+          fast, such as 3 rail kills within 2 seconds in one life. The time is from the first kill to the last. Kills of team mates
+          and from the warm-up do not count, and what no demo shows is left out, with a note of how many.
+          Each moment says whose demo it is from. In a player's own demo the aim is exact. In somebody else's you are spectating.
+          Each moment shows what makes it stand out and what could explain it. Make your own call with keys 1, 2 and 3.
+          A recording shows where the enemy was (red), where each shot went (yellow) and, for rockets and plasma, the exact spot where
+          it would have met them (green). That is worked out from the demo. Clips recorded with older versions do not have it.
+          Save this clip makes one file of just that moment: under 10 MB for Discord, or in best quality. Copy then lets you paste it.
+Chat      Search what was written in your demos: a word, who wrote it, or who was mentioned. It is read together with the stats.
+          Click a line to see what was written before and after, and at which time of which demo. Team chat is only there for the
+          team the recording was made in. It stays on your PC. No check uses it, and it is in no report.
+Stats     Numbers about everybody in your demos: K/D, wins, accuracy, damage, by map, weapon, game mode and opponent, and over time.
+          Press Read the stats once. It only reads the scoreboard, about a tenth of a second for each demo, and needs no scan. After
+          that, new demos are added with every scan, or with Read them at the top. A big scan waits for it and goes on by itself.
+          Tick game modes and maps at the top, as many as you like. The maps can be sorted by any column, and compared by the accuracy
+          of one weapon. The accuracy chart shows any weapons you choose, as the mean of ten matches.
+          The numbers are the server's own. A match that several people recorded counts once. A win or loss counts when the end was
+          recorded and the player was there for at least half of it. The server tells the accuracy of single weapons
+          only in matches of up to about 12 people. For whoever recorded a demo it is worked out from the demo otherwise, except for the
+          shotgun and grenades: in 9 of 10 matches within 1 point for the lightning gun and the railgun, and within 3 for rockets. No check uses these numbers, and they say nothing about cheating.
+Edit      Drag the yellow ends to trim. The red mark is the exact instant that was flagged. Drag clips to reorder them.
+          The preview shows the same explanation the finished video has. Add a note for viewers, turn slow replays on or off
+          (they are off for best plays), slow down a whole clip or only one part of it (Slow part, then drag the blue ends),
+          choose music, its volume and a size, then Create video. Best plays can also be made tall, for Shorts and TikTok: the
+          middle of the picture is shown at full height, and the sides are cut off.
+          With a song, clips and song are two bars on one time scale. Drag the ends of a clip to trim it, drag the blue frame to choose
+          the part of the song, or let the app shorten the clips until they fit.
+          On the beat: best plays are cut like a frag movie made for the song. Frags land on the drums, quick between them and slow on
+          them. Where the song drops out, time slows down, and a big shot lands when it comes back. Clips may change places; the last
+          one stays last. Or choose every kill on a beat, a slow moment on each kill as well, or normal speed.
+          Enemies can be seen through walls in every clip, as an orange glow. Switch it off, limit it to the flagged part or the
+          slow replay, or choose show normals (white lines) instead, for the whole video or for one clip. The video says that
+          it is for viewers. Anything not recorded yet is recorded first.
+Reports   Turns a scan into a PDF and a picture you can drop into Discord. Start a new report, or keep adding to an ongoing one.
+          Player names can be hidden; pictures are left out then, because the game writes names into them. Only players who stand out are named; the rest are counted.
+          Look up a player, next to the list, works for everybody in the demos, also when nothing was flagged: what was measured, how that
+          compares with the others, how much there was to go by, and their most telling seconds to watch. The list starts with the most
+          unusual players, which is good for choosing whom to watch. Somebody is always first, so a place alone means nothing.
+          Check a whole list of players takes names, Steam IDs or profile links, one per line, such as everybody who signed up for a
+          tournament. "Nothing stands out" never means clean.
+          HUD, next to the preview, shows for every shot how many degrees it went beside the enemy's hitbox and how long the enemy had been
+          in view. The ping is allowed for. The list under the video goes to each shot. The numbers say what happened, not why.
+          Blind check, also under Look up a player, shows whether the people the app puts forward are worth your time. You watch clips of
+          them and of twice as many others, mixed and without names. Answers cannot be changed, and who was who is only said when everybody is done.
+          Case file, next to your call on a moment, keeps everything about one player together: status, notes, every moment with what
+          speaks for and against it, how it was seen, and what could not be checked. It never says whether somebody cheats. Save it as
+          a PDF and a data file, for yourself or for sharing (without your notes, your calls and other names).
+Settings  Demos that could not be checked are listed with the reason, and Try again repeats just those.
+          Making videos uses the graphics card when it can (NVIDIA, AMD or Intel) and the processor otherwise. Copy problem
+          details puts a report on the clipboard, without names, folders or Steam IDs. What's new lists every version's changes.
+Videos    Everything you made. A _clip_list.json file next to each video says where every clip came from. With hidden names
+          that file has none either; the full one is kept in AppData\Local\QL Clip Studio\Lists with names.
+
+HOW MOMENTS ARE PICKED
+The analyzer's scores are used as they are, and never changed. The app then takes a second look:
+- Everything together: several mildly odd signs add up, not only the single worst one. This helps most with a single demo.
+- One match or one evening: each is compared with the same player's other matches, so cheating now and then is not averaged
+  away. An evening counts together, which catches milder cheating that no single match shows.
+- Fairness: signs that also have an ordinary explanation (the enemy was heard, just seen, or a teammate saw them) count less.
+  Four of the analyzer's checks reach extreme scores too easily. A level that rests on one of those alone says so.
+- Thin evidence: a low level that rests on one single event, with an ordinary explanation, is counted but the
+  player is not put forward by name.
+- Maps: where a map makes something ordinary for everyone, it is not held against one player.
+- Triggerbots: with the lightning gun and machine guns, people keep firing for a moment when their aim slips off. A triggerbot
+  lets go at once. From a player's own recording the exact moment counts. For everybody else in the demo it is enough to know whether
+  the gun stopped within 150 ms, which happens to people 3 times in 100.
+- Rail triggerbots: how many of all rail shots hit an enemy who was not under the crosshair 50 and 75 ms before? People aim, then fire, and miss
+  about half. Works for everyone in a demo.
+- Aim help: how well the aim stays on visible, moving enemies, for that weapon and distance, while firing and while not.
+  Works for everyone in a demo.
+- Silent aim: the game writes down the exact line of every rail shot and where every lightning gun hit landed. A hit that did not leave
+  anywhere near where the player looked, from a quarter second before to just after, is shown. Lag only shifts a shot in time, so it
+  still lies on the path of the crosshair. It takes two rail hits 12 degrees or more beside it, or three that are 1.5 degrees or more
+  beside it. One alone can be a mistake in the recording: it is shown when you look a player up, and puts nobody on the list.
+  The video then shows where they aimed, where the enemy was and where the shot went.
+- Lightning gun that hardly misses: 36 or more of 40 shots in a row on a moving enemy, several times, or hits that go on while the gun
+  points beside the enemy. That also finds help that leaves the aim looking normal.
+- Locked onto a fast enemy: when somebody flies across the view, a hand follows with corrections, larger the faster the enemy. A
+  program keeps its place on them, also when it wanders a little on purpose. Everybody has a few such half seconds, about 7 in 100.
+- Answers sooner than a person can see: when an enemy suddenly moves differently, it takes about 200 ms until a hand answers. How much
+  of the new movement is in the aim within 150 ms? For people about 4 in 100, on every map. A program answers at once, also when it is
+  smoothed, wanders on purpose, helps only close to an enemy, or watches the screen instead of the game. The player's ping is allowed for,
+  because with a high ping everything they do arrives later. Works for everyone in a demo.
+- Fire button held for a fixed time: some triggerbots press it for exactly the same time, every time. No hand does that.
+- Aim that jumps in the very instant a gun begins to fire, and back when it stops: some aimbots help only while firing. The same for
+  rail shots that hit: a flick speeds up and slows down, a program jumps onto the enemy as the shot leaves.
+- Rockets and plasma that leave beside the aim: a demo holds the way every one of them flew. It has to be the way the crosshair pointed.
+  With silent aim it is not. Works for everyone in a demo, for hits and misses.
+- Exact leads: a rocket has to be fired ahead of an enemy on the move. People get within one degree of the exact spot 1 time in 9, good
+  players too. A program does it nearly every time.
+- Hits right after somebody comes into view: how long was an enemy in view before the first hit? Hits of people begin at about 0.18
+  seconds. What comes earlier is guessing, equally rare for everybody, whatever their ping. Hitting sooner again and again stands out, and
+  so does being much quicker than others all the time. Works for everyone in a demo.
+- Hits at the same height: on level ground a person hits an enemy anywhere from the feet to the head. A program goes for the same spot
+  every time, to within an inch. Works for everyone in a demo, with the rail and the lightning gun.
+- Mild signs together: aim help is judged by three checks at once, and so are wallhacks by two. In people they have nothing to do with each
+  other, so when all of them are a little unusual for one player, that says more than one alone.
+- Wallhacks: is the aim closer to where hidden enemies really are than to where the same enemies were seconds earlier or later? Map
+  knowledge and habit cancel out, because every player is compared with themselves. Works for everyone in a demo.
+- Going along with hidden enemies: nobody can know when somebody behind a wall turns around. Does the aim turn with them anyway? For
+  people hardly at all. Knowing the map, waiting at a corner or guessing where they are does not do that. This finds careful wallhacks
+  that never look straight at anybody, best with several matches of a player.
+- Shots at hidden enemies: people often shoot into corners without seeing anybody. How often is somebody really there, compared with
+  where the same enemies were some seconds before and after? For people it is about as often. This finds a wallhack that is only used to
+  shoot at people behind walls.
+- Corners and doorways: watching the spot where somebody went out of sight, or where you hear them, is normal play. A hidden enemy
+  only counts when the crosshair goes along with them behind the wall. An enemy who hardly moved cannot be followed, so that says
+  nothing either. Until this was checked for a demo, nothing about hidden enemies in it is shown.
+- Modes: stationary enemies are left out, so guarding a frozen player in Freeze Tag is not held against anyone. Race has no
+  enemies and is skipped. Normal values are known for Clan Arena, TDM and CTF. In other modes the bar is much higher.
+- These, from triggerbots on, are the app's own checks (triggers.py). The "newer checks" button adds them to demos you scanned before. No player
+  was assumed to be clean when the normal ranges were set.
+- No event is its own witness: two checks that look at the same shot, or the same enemy behind the same wall, count as one. One long
+  encounter is one sign, however long it lasts. What is not known, such as where an enemy was, never counts against anybody.
+- The same match recorded by several people counts once.
+- Only recordings with 40 pictures a second are judged, which is what Quake Live servers send. When nobody can tell whether your copy of a
+  map is the one they played on, nothing about hidden enemies counts in that demo.
+Settings, "How good is the detection?" has the measured numbers and the blind spots. They come from simulation and
+from cheats planted in real demos, not from confirmed cheaters. Mild aim help and triggerbots with a delay are mostly missed.
+A flag is a reason to look, never proof of cheating.
+
+WHO IT IS
+In-game names change, so every clip shows the player's Steam profile at the top: the profile's name, its address, the name used
+in that demo, and other names the same Steam ID used in your demos. "Show Steam profile" and "Hide player names" in Edit turn it
+off. The profile's name is asked from steamcommunity.com, which sends only the Steam ID. Settings can turn that off.
+
+GOOD TO KNOW
+Wall checks need the match's map on this PC. Settings, Detection coverage lists the maps that are missing.
+While Quake records, nothing pops up and you can keep using the PC. If you want to watch it, choose Small, Medium or Large under
+Game window while recording in Settings; then do not type in that window, and leave it open. If full HD does not work on this PC, a simpler mode is used by itself.
+
+Music: use a file you have the right to use. A video file works too; its sound is taken out. "Add a song" links to YouTube's
+free Audio Library.
+Best plays are recorded with only the crosshair and who was fragged on screen; Settings can bring health, ammo and scores back.
+A visible game window has a fixed size, because dragging it bigger would ruin the clip.
+Who is checked: everyone in a demo. The player who recorded it gets every check. The others get the ones that work with aim in
+whole degrees: seeing through walls, aim help and rail triggerbots, while they are near.
+Best plays: double kills and better, rockets that hit in mid-air, flick rails, very long rails, lightning gun runs and gauntlet
+kills. Settings, Appearance has light and dark.
+If a recording goes wrong, recording_log.txt in AppData\Local\QL Clip Studio says what happened.
+Settings, Clear app data starts over. It asks first, and never touches your demos.
+"QLStats" next to a player opens their page on qlstats.net. Ratings there are background, never evidence.
+
+WHAT IT CHANGES
+Only its own folders (Documents\QL Clip Studio, and AppData\Local\QL Clip Studio for large working files) and one desktop
+shortcut. Demos, earlier results and Quake Live are only read.
+Python, if missing, is one fixed file from python.org, used only if its published checksum matches.
+"Install" downloads numpy, pillow and imageio-ffmpeg from pypi.org, and WolfcamQL (GPL-2.0) from github.com/brugal/wolfcamql.
+The analyzer in app\analyzer is release 0.18.15, unchanged, plus qla_trace.dll, qla_shots.exe and qla_stats.exe. The first is the analyzer's own
+fast line-of-sight helper, built from its source (qla_trace.c). It gives the same results, many times faster.
+qla_shots.exe reads the rockets out of a demo, and qla_stats.exe what the server said about the score. They are built on Uber Demo
+Tools by mightycow (GPL v2), like the analyzer's own qla_extract.exe. Their source is in app\analyzer\source.
+The source of the starter program is app\launcher.c.

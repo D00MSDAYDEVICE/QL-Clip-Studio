@@ -1,0 +1,484 @@
+[
+ {
+  "version": "0.28.1",
+  "date": "December 29, 2026",
+  "notes": [
+   "Fixed: on a PC that never had QL Clip Studio before, 0.28 did not open and said \"No module named 'PIL'\". It opens now and installs what it needs with one button.",
+   "Fixed: \"Rocket left beside the aim\" blamed innocent players. While a match was paused by a timeout, one rocket in the air was counted again 40 times a second, over 5,000 times in one demo. It counts once now. This also corrects the check for rockets that lead an enemy exactly.",
+   "Fixed: a player whose connection hangs for a moment and then jumps ahead is no longer blamed for the direction of a rocket fired in that jump. Very fast flicks and shots of somebody else standing right beside them are told apart now, too.",
+   "The old rocket numbers no longer count from the first start on. Press \"Check them again\" above the list to look at the rockets in your demos anew."
+  ]
+ },
+ {
+  "version": "0.28",
+  "date": "December 28, 2026",
+  "groups": [
+   [
+    "New",
+    8
+   ],
+   [
+    "Better",
+    5
+   ],
+   [
+    "Detection",
+    8
+   ],
+   [
+    "Fixed",
+    5
+   ]
+  ],
+  "notes": [
+   "Stats: look up anybody in your demos. K/D, wins, accuracy, damage and kills a minute, results on every map, by game mode and against whom, and how all of it changes over time.",
+   "Stats: accuracy of each weapon, also as a chart with any weapon you like, and compared by map. Tick as many game modes and maps as you want.",
+   "Chat: search everything that was written in your demos, by word, by who wrote it, or by who was mentioned. Click a line to see what was written before and after.",
+   "Best plays: last one standing. The last one alive on the team, who then won the round, with how many enemies were left.",
+   "Best plays: pixel rails, for a kill with the railgun with at most a quarter of the enemy in sight.",
+   "Best plays: one-sided LG fights, where the winner was on target far more often.",
+   "Best plays: filter by kind of play and by weapon with one click, sort by best, newest or player, and leave out players you do not want to see.",
+   "Edit: clips and song are two bars on one time scale. Trim clips right there, choose the part of the song, zoom in, and shorten the clips to fit the song with one click.",
+   "Best plays: the list is now the big part of the window. \"Big video\" brings the old layout back.",
+   "Demos that were last checked by an older version are named, with a button to check them again. At the end it says who is new on the list and who is not on it any more.",
+   "Stats and chat can be read while a big scan runs. The scan waits, and goes on by itself.",
+   "Demos that are left out on purpose, because too much of the recording is missing, are listed apart from demos with a real problem.",
+   "Your demos are looked at once more for best plays, to find the new kinds.",
+   "Aimbots are easier to find. In our tests with planted aim help that only works close to an enemy, 85 of 100 are found from a single match, 77 before.",
+   "Every rail hit is checked against the game's own records in the demo. Before, 18 of 100 rail hits the app counted had never happened. Every check that uses rail hits is better for it.",
+   "The degrees on the HUD are more exact, and it says when the game itself does not confirm a hit.",
+   "A rail shot that is in a demo twice counts once, and when the records do not agree it counts for nothing.",
+   "Checks that are not proven yet are on trial: you see them when you look somebody up, but they put nobody on the list.",
+   "Demos with holes in the recording, in which nobody can be judged, no longer count with what older versions found in them. This can take players off the list.",
+   "The blind check is stricter: the clips are checked before anybody sees them, everybody gets exactly the same ones, and answers cannot be mixed up.",
+   "Please check your demos again with this version before you act on anybody. What the app shows is a reason to look, never proof.",
+   "Lightning gun kills were counted as \"Anything else\" since version 0.12.0, so lightning gun runs were missing in best plays and a search for them found nothing.",
+   "The ring around the enemy and the mark of the shot were drawn too close to the middle of the picture. This also corrects clips you already recorded. The degrees were right.",
+   "Some Freeze Tag demos stopped the newer checks with an error. They are checked again by themselves.",
+   "Demos in which nobody could be measured were said to be missing. They were there, and had been checked.",
+   "The results could fail to open when two players had recorded the same match."
+  ]
+ },
+ {
+  "version": "0.27.0",
+  "date": "December 26, 2026",
+  "notes": [
+   "New: HUD on the preview, with a switch to the right of the video. It shows for every shot how many degrees it went beside the enemy's hitbox, and how long the enemy had been in view before the shot. The player's ping is allowed for, the way the server does it.",
+   "Under the video is a list of all shots in the clip. Click one to go there. It also works for clips you recorded before; only the rings and lines need a new recording, and there is a link for that.",
+   "For best plays the HUD is off until you switch it on.",
+   "New check: hitting people sooner than others can react. In 38,600 first hits by 846 people hardly anybody hits within 0.18 seconds of seeing somebody, whatever their ping. Doing it again and again stands out, and so does being much quicker than others all the time. Works for everyone in a demo.",
+   "Look up a player now shows how quickly they hit somebody they have just seen, next to everybody else in your demos.",
+   "Shots at hidden enemies: when several enemies are hidden at once, they are now compared together. Before, one player could look a little more or less unusual than they were.",
+   "Blind check: answers cannot be changed any more, up to three people can do it one after the other, and nothing is shown before all of them are done. The others now always come from the same demos.",
+   "Two odd hits in the same fight count as one, because one moment of lag can cause both.",
+   "Recordings with holes in them are noticed, and nothing is counted across a hole.",
+   "This was reviewed independently again. Please check your demos again with this version before you act on anybody."
+  ]
+ },
+ {
+  "version": "0.26.0",
+  "date": "December 26, 2026",
+  "notes": [
+   "The app was reviewed independently, and this version fixes what the review found. Please check your demos again with it before you act on anybody the app puts forward.",
+   "New: Blind check, under Look up a player. You watch short clips of people the app puts forward and of twice as many others from the same demos, mixed and without names, and say for each whether you would look closer. At the end the app tells you who was who, and whether its choice was any better than luck. A second person can do the same one.",
+   "Shots at hidden enemies: a shot at somebody who came into view a moment before could count as fired blind. Now an enemy only counts as hidden when the demo shows that nobody could have seen them at the shot and for more than half a second before.",
+   "One odd rail hit no longer puts anybody on the list. It takes two in different shots. A single one is still shown when you look a player up.",
+   "Lightning gun hits beside the enemy: several short runs no longer add up to a long one. It takes two long ones.",
+   "A weak second sign no longer counts as support for a level.",
+   "No single match can carry the result for shots at hidden enemies any more. Every match is left out once, and it has to hold each time.",
+   "When somebody left and another player took their place, their ping and their position are never mixed up any more.",
+   "Demos where nobody can tell whether your copy of the map is the right one no longer count for anything about hidden enemies.",
+   "Demos that are cut off, or recorded at another speed than 40 pictures a second, are refused with the reason instead of being judged.",
+   "Clips for \"same height\" and \"exact leads\" now show the very hits that were counted, with the same gun and the same height.",
+   "Settings, Detection coverage, now says when several people stood out in one demo at once, when rockets could not be read, and when a map could not be verified.",
+   "The texts are more careful: they say how far something is from what was seen in the demos the checks were made with, not what no human can do."
+  ]
+ },
+ {
+  "version": "0.25.1",
+  "date": "December 26, 2026",
+  "notes": [
+   "Hits at the same height: less strict now. In close lightning gun fights everybody stays at one height, and whoever keeps the crosshair level always hits at the height of their own eyes. That could have made an honest player look suspicious.",
+   "Tested on the demo of an aimbot user that comes with WolfcamQL: he is the only one of 13 players who is put forward.",
+   "Nothing has to be checked again if you already did it with 0.24.0 or 0.25.0."
+  ]
+ },
+ {
+  "version": "0.25.0",
+  "date": "December 26, 2026",
+  "notes": [
+   "Every new recording of a suspected moment now shows what the demo knows: a red ring where the enemy was, how far the crosshair was from them, and a yellow line to where each shot went. For rockets and plasma a green mark shows the exact spot where the shot would have met the enemy. Clips you recorded before stay as they are; delete and record them again to get it.",
+   "Nothing has to be checked again."
+  ]
+ },
+ {
+  "version": "0.24.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "New check: rockets and plasma that leave beside the aim. A demo holds the way every rocket, grenade and plasma ball flew, and it has to be the way the crosshair pointed. With silent aim it is not. In 384,000 real rockets, grenades and plasma balls nobody had more than three in a match. Works for everyone in a demo, for hits and misses.",
+   "New check: exact leads. A rocket has to be fired ahead of an enemy on the move, and people get within one degree of the exact spot 1 time in 9, good players too. An aimbot does it nearly every time.",
+   "New check: hits at the same height every time. A person hits an enemy anywhere from the feet to the head. An aimbot goes for the same spot, to within an inch. Works for everyone in a demo, with the rail and the lightning gun.",
+   "New check: shots at hidden enemies. People often shoot into corners without seeing anybody. The app now counts how often somebody was really there, compared with where the same enemies were seconds before and after. People do not beat chance, a wallhack does. It works for everyone in a demo.",
+   "Silent aim that only helps close to the crosshair is now found too: three rail hits that went more than 1.5 degrees beside everywhere the player looked. In real matches nobody had three.",
+   "The lightning gun check for hits beside the enemy now starts at 1.5 degrees instead of 3.",
+   "Machine gun bullets that hit while the gun points more than 5 degrees beside are found too."
+  ]
+ },
+ {
+  "version": "0.23.1",
+  "date": "December 25, 2026",
+  "notes": [
+   "Fixed: rail streaks and team sizes of best plays now also come for demos that were scanned with an older version. The button at the top says how many there are to look at again. Until then, everything found before stays."
+  ]
+ },
+ {
+  "version": "0.23.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "New: see where the shot went. When somebody hits an enemy they were not aiming at, the video now shows it as it happens: a red ring on the enemy, a yellow line to where the shot really went, and how many degrees it was beside the crosshair. In the app while you watch, and in the finished video.",
+   "New check: a lightning gun that hardly misses, or that goes on hitting while it points beside the enemy. It also finds help that leaves the aim looking normal.",
+   "One rail hit that went far beside the crosshair is now enough to put a player on the list. Before, it took two.",
+   "The checks for aimbots now allow for ping. With a high ping a program looks slower, more like a person, and was often missed. Slow aim pulls and help that is only on while firing are also found more often from a single match.",
+   "New filter: game mode and team size, such as up to 4v4, or 5v5 and bigger, for suspicious moments and best plays. Older demos get their team size when they are looked at again.",
+   "New best play: rail streaks. Five or more rail hits in a row without a miss, with how much damage that was, also when it was only one kill or none.",
+   "Players whose raised level rests on checks that flag too easily, or on one single event, are counted but no longer put forward by name."
+  ]
+ },
+ {
+  "version": "0.22.1",
+  "date": "December 25, 2026",
+  "notes": [
+   "Fixed: after an update the app could seem not to open at all. It read older results and new clips before it showed its window, which can take minutes. Now the window opens first and shows what it is doing.",
+   "If the app window does not come up within half a minute, the app opens in your normal browser instead.",
+   "If part of the app is missing or left over from another version, it says so and what to do, instead of doing nothing.",
+   "New in the app folder: \"Start with messages\". It opens the app with a window that shows every message, for when something is wrong."
+  ]
+ },
+ {
+  "version": "0.22.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "\"Fired as the crosshair swept onto an enemy\" no longer fills the list. Everybody who likes to flick does that, whether the shot hits or not. It is only listed when that player's rails also hit unusually often in that very instant.",
+   "The same goes for other single moments, such as locking on or leading a target: they are only listed when the player does it unusually often. To watch the most telling seconds of anybody else, use Look up a player.",
+   "Fixed: false signs of seeing through walls in demos from before a Workshop map was updated. The walls stood elsewhere back then, so everybody seemed to aim at hidden enemies. The app now notices that from the lines of the rail shots and leaves those checks out. This happened on 4charon and akclassics.",
+   "Because of that, wallhacks on those two maps are found more easily in newer demos.",
+   "The app keeps its own folder clean, so nothing about your PC gets into it."
+  ]
+ },
+ {
+  "version": "0.21.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "New check: the way the aim locks on. A hand that moves onto an enemy gathers speed first and slows down at the end. A program covers the largest piece of the way first, then less and less. Real players did that 1 or 2 times in 100, planted aimbots 23 to 38 times in 100.",
+   "This finds aimbots that only help for an instant, for example with a key, which the other checks hardly saw. In a test, a fast one was found 65 times in 100 from a single demo and 99 times from five.",
+   "Look up a player now shows a picture: how soon their aim answers when an enemy moves differently, next to what is usual and next to a simulated aimbot. It is in the case file too.",
+   "The next scan looks at your earlier demos for the new check and the picture too, some with every portion."
+  ]
+ },
+ {
+  "version": "0.20.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "Triggerbots with the lightning gun and machine guns are now found for everybody in a demo, no longer only for the player who recorded it. When the crosshair slips off somebody, people go on firing for a moment: only 3 times in 100 has the gun stopped within 150 ms. A triggerbot lets go at once.",
+   "In a test, such a triggerbot was found 61 times in 100 from a single demo and 99 times from five, seen only through other people's recordings. No real player was singled out in 121 demos with 631 people.",
+   "The next scan looks at your earlier demos for the new check too, some with every portion."
+  ]
+ },
+ {
+  "version": "0.19.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "Mild signs now count together. Three checks for aim help and two for wallhacks have nothing to do with each other in real players. When all of them are a little unusual for the same player, that says more than one alone.",
+   "In a test with cheats planted into real matches, found from a single demo: a slow aim pull 75 times in 100, before 57. Aim help that works only close to an enemy 74, before 46. Only while firing 45, before 19. No real player was singled out in 121 demos with 631 people.",
+   "New check for the railgun: the aim jumps onto somebody in the very instant of the shot. A flick speeds up and slows down. In 35,213 rail hits of real players that happened 268 times, and nobody had many.",
+   "The next scan looks at your earlier demos for the new check too, some with every portion."
+  ]
+ },
+ {
+  "version": "0.18.0",
+  "date": "December 25, 2026",
+  "notes": [
+   "New check: answers sooner than a person can see. When an enemy suddenly moves differently, it takes about 200 ms until a hand answers. A program answers at once. Smoothing, wandering on purpose, or helping only close to an enemy does not hide that, and neither does watching the screen instead of the game.",
+   "New check: aim that goes along with hidden enemies. Nobody can know when somebody behind a wall turns around. Knowing the map or waiting at a corner does not make the aim turn with them.",
+   "Careful wallhacks are found much more often, because this check and the one for aiming near hidden enemies are now also judged together. In a test, one that never looks straight at anybody was found 91 times in 100 from five matches, before 55.",
+   "In a test with cheats planted into real matches, a bot that watches the screen was found 97 times in 100 from a single demo, and a slow aim pull 97 times from five matches, before 25. No real player was singled out in 121 demos with 631 people.",
+   "New check: the fire button held for the same time, every time. Some triggerbots do that.",
+   "The checks that were new in 0.17.0 take less than half as long.",
+   "The next scan looks at your earlier demos for the new checks too, some with every portion."
+  ]
+ },
+ {
+  "version": "0.17.0",
+  "date": "December 24, 2026",
+  "notes": [
+   "New check: hits without aiming there, also called silent aim. The game writes down where every rail and lightning gun beam went. When it left beside everywhere the player looked and still hit, the app shows it. Lag is allowed for. In 217 demos with 31,136 rail hits there was not a single one.",
+   "New check: crosshair locked onto a fast enemy. When somebody flies across the view, a hand follows with corrections, and they get larger the faster the enemy is. A program keeps its place. Also finds locks that wander a little on purpose: in a test, 7 in 10 of them from a single match, and all of them from five.",
+   "New check: the aim jumps in the very instant a gun begins to fire, and back when it stops. Some aimbots help only while firing.",
+   "Careful wallhacks used in many matches are found far more often, because the app now also looks at how often somebody is a little above the usual, match after match.",
+   "Fixed: on akclassics and 4charon the app could blame players for something everybody does there. The enemies come from the same side again and again on those maps.",
+   "Fixed: on some Workshop maps, such as 4charon, the picture smeared because the map leaves parts of the view undrawn and old pictures piled up there. This works while the game window is hidden, which is the normal setting.",
+   "The next scan looks at your earlier demos for the new checks too, some with every portion."
+  ]
+ },
+ {
+  "version": "0.16.0",
+  "date": "December 24, 2026",
+  "notes": [
+   "Watching a doorway is no longer flagged. When somebody steps behind a wall and comes back out where the crosshair waits, that is normal play. It only counts when the crosshair goes along with them behind the wall. In a test with 54 demos, 229 of 275 findings about hidden enemies turned out to be just that; before, the app caught 37 of them.",
+   "Moments about hidden enemies are only shown after the app's own checks have looked at the demo. Until now, demos in a half-finished scan showed them unchecked. Demos you already scanned get the new rule first when the scan goes on, which takes a few seconds each.",
+   "New: Save this clip. One moment or play as a file by itself, always under 10 MB for Discord, or in best quality. Afterwards, Copy puts the video on the clipboard, so Ctrl+V attaches it in Discord.",
+   "Fixed: the sound could start seconds before the picture. The sound now waits, and both begin together at the start.",
+   "Recordings of fast plays take up to 30% less space and are easier to play.",
+   "New: Look up a player. Search anybody in your demos by name, Steam ID or profile link, also when nothing was flagged. You see what was measured, how it compares with the others, how much there was to go by, and their most telling seconds to watch.",
+   "New: the same list sorted by most unusual first, for choosing whom to watch. In a test with 449 people, a wallhack used for a tenth of one match came among the first 20 in 64 of 100 cases, while the strict limits find 26. Somebody is always first, so a place alone means nothing.",
+   "New: Check a whole list of players, for example everybody who signed up for a tournament. Paste names or Steam IDs, and copy the result for the other admins.",
+   "After a stop, demos that were already read are finished much sooner: the players are compared once, not after every portion.",
+   "The case file, also as a PDF, now says what the app found and how much that is worth.",
+   "The app now says how long recording really takes on your PC. It measures that itself.",
+   "Before a scan, the app says about how long it will take, going by your last scan at that speed.",
+   "New: tall videos of your best plays, for Shorts and TikTok. In Edit, under Shape.",
+   "Fixed: a montage could not be made when every kill was trimmed out of its clips.",
+   "Copy problem details is easier to read: very short player names no longer turn every 0 and every it into [player].",
+   "When the game cannot start its graphics, the app now says that instead of pointing to a log file."
+  ]
+ },
+ {
+  "version": "0.15.2",
+  "date": "December 24, 2026",
+  "notes": [
+   "Fixed: a big scan could end with The analyzer stopped with an error. The analyzer had failed to write one of its own web pages, which this app does not use. Such a page is skipped now.",
+   "If the analyzer cannot compare the players at the end, the scan goes on with everything else and says what is missing.",
+   "The last error of a scan is kept, and is part of Copy problem details."
+  ]
+ },
+ {
+  "version": "0.15.1",
+  "date": "December 24, 2026",
+  "notes": [
+   "Scanning is about a tenth faster: the app's own checks take 20% less time and the search for best plays 30% less, with exactly the same results.",
+   "After Stop, the app no longer says that automatic checking was turned off when it was never on."
+  ]
+ },
+ {
+  "version": "0.15.0",
+  "date": "December 24, 2026",
+  "notes": [
+   "Big folders, with more than 300 new demos, are scanned in portions, the newest matches first. The first results appear after about 100 demos instead of after hours, and Stop keeps the results of every finished portion.",
+   "While a big folder is being scanned, you can already watch and record what was found. The scan waits, and goes on by itself afterwards.",
+   "Thousands of demos no longer make the app slow: results that took minutes to open take seconds, and long lists show 400 rows at a time.",
+   "The detection was tested on 50 demos that were never used to tune it, with 449 people: no real player was singled out. Mild wallhacks are found less often than the older numbers said, so Settings, under How good is the detection?, now shows the new ones.",
+   "Nothing pops up while clips are recorded: the game can now run out of sight, and you can keep using the PC. This is the new standard. If you like to watch it record, choose Small, Medium or Large in Settings, under Game window while recording.",
+   "Several clips are recorded with one start of the game, up to 12, instead of starting it again for every clip and every replay. A finished clip is also converted while the next one is being recorded.",
+   "If a recording out of sight fails, the app shows the window and tries again by itself. If several clips at once do not work, it records them one at a time.",
+   "Fixed: on a PC without speakers or a headset, nothing could be recorded.",
+   "Kills now land on the music on slower PCs too. There, a recording starts a little late, and the app now measures how late.",
+   "Closing the game window stops the recording, and the app now says what to do if the window is in your way.",
+   "If security software blocks the part that reads demos, the app now says so on Windows, instead of calling the demos damaged.",
+   "Best plays with a clean screen now surely show who was fragged, and leave out the flying damage numbers too.",
+   "Fixed: a stray word, null, in Settings.",
+   "While scanning, the app says what it is doing in plain words, for example Checking demo 12 of 101.",
+   "Tested for the first time with the Windows versions of Python, the video tools and WolfcamQL before it was released."
+  ]
+ },
+ {
+  "version": "0.14.1",
+  "date": "December 24, 2026",
+  "notes": [
+   "New way to follow a song: Montage, short slow part. The quick cuts go on into the quiet part of the song, and time slows down only for about the last five seconds before it comes back. More fast frags come before it."
+  ]
+ },
+ {
+  "version": "0.14.0",
+  "date": "December 24, 2026",
+  "notes": [
+   "Montage: best plays with a song are now cut like a real frag movie. Every bar gets two to five frags of uneven length, on the hits of the drums. Clips come in quick, slow down into the frag and leave quick, with motion blur, and the next clip moves on from the last one.",
+   "When the song drops out, time slows down between black bars. A lightning gun starts on one note and lasts as long as it. The best shot waits and lands exactly when the song comes back.",
+   "The app finds the best part of the song by itself, unless you set where it starts. The video starts with action, and the title comes with the first frag.",
+   "Very slow parts get pictures in between, so slow motion is smooth.",
+   "Make a frag video can now take 40 plays, about a minute of montage. The length shown before you start is right for montages too.",
+   "Add a song and choose Make a frag video. The older ways to follow a song are still there. A clip whose speed you set yourself keeps it.",
+   "Best plays are recorded with a clean screen, like most frag movies: only the crosshair and who was fragged. Settings has a switch if you want health, ammo and scores back. Suspicious moments always show the whole screen.",
+   "Fixed: kills in a video came one picture early. In slow motion that was more than a tenth of a second before the music.",
+   "Wallhacks that aim straight at hidden enemies are found more often. In our test, in a big folder, one used for a fifth of a match is now found 78 times in 100 instead of 60. Someone who only looks beside hidden enemies in their own recording is found a little less often. Still no real player in the 101 test demos was singled out by these checks.",
+   "Videos are made faster on a PC with many cores: several clips are worked on at once, within the limit you set for processor use. Stop now works within a second instead of after the clip.",
+   "All demos need one new scan: for the new wallhack check, and because best plays now also save when a beam starts and when shots are fired."
+  ]
+ },
+ {
+  "version": "0.13.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Synced to your song: add a song and the app finds its beat, then speeds up or slows down the parts between kills so that every kill lands on a beat. Cuts do too, to the end of a long video. It prefers beats with a drum you can clearly hear.",
+   "Two more ways to sync: the same with a slow moment on each kill, or normal speed where only the start and end of a clip move. A clip whose speed you set yourself keeps it.",
+   "Recording a clip should be much quicker. The game used to compress every picture on one processor core while recording. The app now does that afterwards, all at once. It measures both ways on your PC and keeps the quicker one.",
+   "When there is room on your drive, best plays are recorded with 120 pictures a second, so parts that a song slows down stay smooth.",
+   "After making a video, the app says how many kills are on the beat."
+  ]
+ },
+ {
+  "version": "0.12.1",
+  "date": "December 23, 2026",
+  "notes": [
+   "The app's own cheat checks run more than twice as fast, with exactly the same results.",
+   "Mild cheating is found more often in big folders. For players with one or two demos, a wallhack used for 10% of a match is now found 48 times in 100 instead of 24. Still no real player was singled out by these checks in the 101 test demos.",
+   "Matches of one evening are now also judged together when it comes to hidden enemies and aim that sticks. Before, only the counted signs were.",
+   "Case file: a table shows how often the player does each thing next to a typical player, and next to what only 1 in 100 players reach.",
+   "The time left of a scan is closer to the truth.",
+   "A demo that is damaged in the middle is now named, with how much of it could be read. Before, the rest of the match was missing without a word.",
+   "Kills from the warm-up no longer count in best plays and Find kills.",
+   "Fixed: a clip added right before a new kill search could drop out of the video.",
+   "Fixed: automatic scanning tried the same broken demo again and again.",
+   "Fixed: the app starts when Windows keeps programs out of the Documents folder. Its files then go into its own folder."
+  ]
+ },
+ {
+  "version": "0.12.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Find kills: search every kill in your demos by killer, victim, weapon, how many and how fast, for example 3 rail kills within 2 seconds. Then record the clips or add them to your video.",
+   "Best plays now say who was fragged, instead of Own demo.",
+   "Best plays run at normal speed. A slow replay is only added when you turn it on.",
+   "Slow part: in Edit, slow down just one stretch of a clip. Drag its two blue handles to choose which.",
+   "Adding a song is sturdier: if it fails, the app says why. It also works when Windows protects your Documents folder, and in Make a frag video.",
+   "Demos that could not be read are listed in Settings with the reason and a Try again button. Before, a failed demo could look like one without any plays.",
+   "One damaged or very large demo no longer stops the others from being scanned.",
+   "Demos recorded at 125 to 500 pictures a second work for best plays. The cheat checks leave them out and say so.",
+   "Rail kills by headshot and heavy machine gun kills count in best plays. They were missing.",
+   "Case file for admins: one page per player with your status and notes, every moment, what speaks against it, and what could not be checked. The copy for sharing leaves out your notes and other names.",
+   "Fairer results: one long encounter can no longer carry a result alone, and your own recordings and other people's have separate normal values everywhere.",
+   "Nobody gets credit for aiming where an enemy was before a teleport, a respawn or a change of player.",
+   "Patch notes have bullet points, and a Copy for Discord button."
+  ]
+ },
+ {
+  "version": "0.11.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Fairer results, after an outside review of the whole detection. No event counts twice, one long encounter counts as one sign, and what is not known never counts against anybody.",
+   "The hidden-enemy check was measured again on 101 demos. Its old normal value was partly made by the check itself.",
+   "When somebody takes over a player slot, nobody gets credit or blame for what the other person did.",
+   "The same demo saved under two names, and one match recorded by several people, are counted once in every case.",
+   "Hide names now also cleans the list saved beside the video, and leaves pictures out of the report, because the game writes names into them.",
+   "Recordings and finished videos have to play to the end before they count as good.",
+   "Lightning gun runs in best plays count only while really firing.",
+   "Fixed: the switches in Edit were cut off at the right, and trimming could let go of the handle while something was loading.",
+   "Hard to explain is now called Review first."
+  ]
+ },
+ {
+  "version": "0.10.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Closing the Quake window now stops the recording. Before, the app took it for a failed one and opened it again.",
+   "Recording takes half as long: Watch and Record all record each clip once. The slow replay is recorded when you ask for it, or when you make a video with it.",
+   "Videos are made on the graphics card when there is one that can: NVIDIA, AMD or Intel. If it fails, the processor takes over by itself. Settings can switch it off.",
+   "Every clip has a status: New, Queued, Ready or Watched, and you can filter by it.",
+   "Add to queue: pick clips one by one, then record them all in one go.",
+   "Make a frag video in one step: the best plays are picked, ordered, recorded and joined with your song.",
+   "This is me: mark yourself in the player list, and your own plays come first.",
+   "Copy problem details in Settings, for when something goes wrong. Names, folders and Steam IDs are taken out.",
+   "Patch notes for every version since the first one."
+  ]
+ },
+ {
+  "version": "0.9.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Best plays: scan for multi-kills, mid-air rockets, flick rails, long rails and lightning gun runs, and make a frag video. You choose before the scan: suspicious moments, best plays, or both. The two never mix.",
+   "Filter by player. People are told apart by Steam ID, and one box takes all of a player's clips.",
+   "Filter by level: High, Elevated, Watch, Normal, and how each moment looks, such as Likely ordinary.",
+   "Holding a corner is no longer treated as following an enemy through a wall.",
+   "New check: aim that sticks to moving enemies, for everyone in a demo.",
+   "New check: railgun triggerbots, for everyone in a demo.",
+   "Every moment says whose demo it is from, and who you are spectating.",
+   "Scan speed: Fast now uses every core. It was held at 8 demos at a time.",
+   "The time left is worked out for each step of a scan, so it no longer says a minute when it is not.",
+   "Light and dark mode in Settings.",
+   "A Python you already have is found by itself, or you can point to it.",
+   "Version number and patch notes in Settings."
+  ]
+ },
+ {
+  "version": "0.8.1",
+  "date": "December 23, 2026",
+  "notes": [
+   "Created by QuakeClips, and the version number, on the home screen."
+  ]
+ },
+ {
+  "version": "0.8.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "New wallhack check that compares each player with themselves. It works for everyone in a demo.",
+   "Game modes are told apart. In modes that were not measured yet, a result has to be far more unusual.",
+   "Hidden enemies glow orange again by default, instead of white lines."
+  ]
+ },
+ {
+  "version": "0.7.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Triggerbot check for the lightning gun and machine guns.",
+   "Watch a moment before you add it, pick several at once, and queue recordings.",
+   "The app can get Python for you."
+  ]
+ },
+ {
+  "version": "0.6.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Watch a moment before you add it to a video.",
+   "Enemies can be shown through walls in any clip: always, only for the flagged part, only in the slow replay, or never.",
+   "Get all ready to watch records a whole list in one go.",
+   "The game window can be small, medium or large while it records.",
+   "Cool scan speed uses Windows' efficiency mode."
+  ]
+ },
+ {
+  "version": "0.5.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "Reports: a PDF and a picture for Discord, once or as an ongoing report. Names can be hidden.",
+   "Home button, and a choice between one demo and a folder.",
+   "A checklist of everything a scan looks for. Each check can be turned off.",
+   "Scan speed: Cool, Automatic or Fast. Scanning is faster with the same results.",
+   "Music volume, and a link to free music.",
+   "Clear app data, with a question first.",
+   "Fewer false alarms from single events and from maps where something is ordinary for everyone."
+  ]
+ },
+ {
+  "version": "0.4.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "The player's Steam profile is shown at the top of every clip, because in-game names change.",
+   "Several matches on one evening are looked at together, which finds milder cheating.",
+   "Find demos on this PC."
+  ]
+ },
+ {
+  "version": "0.3.0",
+  "date": "December 23, 2026",
+  "notes": [
+   "An explanation on screen in every clip, slow replays, and notes for viewers.",
+   "A second look at the scores: several mildly odd signs add up, one odd match is not averaged away, and ordinary explanations count.",
+   "Your own call on each moment with keys 1, 2 and 3."
+  ]
+ },
+ {
+  "version": "0.2.0",
+  "date": "December 22, 2026",
+  "notes": [
+   "New, simpler design with Moments, Edit and Videos.",
+   "Check a single demo by dropping it in.",
+   "Opens like a normal program, and installs what it needs with one button."
+  ]
+ },
+ {
+  "version": "0.1.0",
+  "date": "December 22, 2026",
+  "notes": [
+   "The first version: scans demos, records flagged moments as real gameplay, and joins them into one video with music."
+  ]
+ }
+]

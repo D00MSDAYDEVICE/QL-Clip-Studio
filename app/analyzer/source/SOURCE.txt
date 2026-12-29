@@ -1,0 +1,8 @@
+Source code of the programs in this folder that are built on Uber Demo Tools (GPL v2, see LICENSE.txt one folder up)
+
+qla_shots.exe    qla_shots.cpp and udt_source.zip, built with build_shots.sh on Linux with mingw-w64. Built twice from the same source it comes out the same, byte for byte.
+qla_stats.exe    qla_stats.cpp and udt_source.zip, built the same way: build_shots.sh <UDT_DLL> qla_stats.exe qla_stats.cpp
+qla_extract.exe  qla_extract.cpp and Uber Demo Tools. It is the program that came with the released analyzer 0.18.15, unchanged.
+
+udt_source.zip is the folder UDT_DLL of https://github.com/mightycow/uberdemotools at revision 253a8d2538ad14fab79df03cc70ad91b90bce1ab, without changes, without the ready-made libraries.
+app/files.json lists the SHA-256 of every file in this package.
